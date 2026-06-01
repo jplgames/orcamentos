@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A-Tech | Orçamento de Computador</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="../index.html" aria-label="Voltar para a página inicial"><h2>A-Tech</h2></a>
+        <nav aria-label="Opções de orçamento">
+            <a href="../view/orcamento-celular.html">Celular</a>
+            <a href="../view/orcamento-tablet.html">Tablet</a>
+            <a href="../view/orcamento-computador.html" aria-current="page">Computador</a>
+        </nav>
+    </header>
+
+    <main class="form-page">
+        <section class="form-card">
+            <p class="eyebrow">Orçamento rápido</p>
+            <h1>Orçamento para computador</h1>
+            <p class="form-intro">Informe os dados do notebook ou desktop para enviar ao n8n e receber no WhatsApp os detalhes do pedido.</p>
+
+            <form class="budget-form" data-device-type="Computador">
+                <input type="hidden" name="tipo" value="Computador">
+
+                <div class="form-grid">
+                    <label>
+                        Nome do cliente
+                        <input type="text" name="nome" placeholder="Ex.: Ana Costa" required>
+                    </label>
+                    <label>
+                        WhatsApp do cliente
+                        <input type="tel" name="whatsapp" placeholder="Ex.: (31) 97777-6666" required>
+                    </label>
+                    <label>
+                        Tipo de computador
+                        <select name="tipo_computador" required>
+                            <option value="">Selecione</option>
+                            <option value="Notebook">Notebook</option>
+                            <option value="Desktop">Desktop</option>
+                            <option value="All-in-one">All-in-one</option>
+                        </select>
+                    </label>
+                    <label>
+                        Marca/modelo
+                        <input type="text" name="marca_modelo" placeholder="Ex.: Dell Inspiron 15, PC gamer" required>
+                    </label>
+                    <label>
+                        Sistema operacional
+                        <select name="sistema_operacional" required>
+                            <option value="">Selecione</option>
+                            <option value="Windows">Windows</option>
+                            <option value="macOS">macOS</option>
+                            <option value="Linux">Linux</option>
+                            <option value="Não sei">Não sei</option>
+                        </select>
+                    </label>
+                    <label>
+                        Defeito principal
+                        <select name="defeito_principal" required>
+                            <option value="">Selecione</option>
+                            <option value="Não liga">Não liga</option>
+                            <option value="Lento/travando">Lento/travando</option>
+                            <option value="Esquentando/desligando">Esquentando/desligando</option>
+                            <option value="Tela/imagem">Tela/imagem</option>
+                            <option value="Formatação/sistema">Formatação/sistema</option>
+                            <option value="Upgrade/peças">Upgrade/peças</option>
+                            <option value="Outro">Outro</option>
+                        </select>
+                    </label>
+                </div>
+
+                <label>
+                    Descreva o problema
+                    <textarea name="descricao" rows="5" placeholder="Descreva o comportamento, ruídos, mensagens de erro e quando o problema começou." required></textarea>
+                </label>
+
+                <button class="btn submit-btn" type="submit">Enviar orçamento pelo n8n</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 A-Tech Assistência Técnica. Todos os direitos reservados.</p>
+    </footer>
+    <script src="../js/config.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>

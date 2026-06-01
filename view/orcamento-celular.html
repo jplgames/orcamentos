@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A-Tech | Orçamento de Celular</title>
+    <link rel="stylesheet" href="..\css\style.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="../index.html" aria-label="Voltar para a página inicial"><h2>A-Tech</h2></a>
+        <nav aria-label="Opções de orçamento">
+            <a href="../view/orcamento-celular.html" aria-current="page">Celular</a>
+            <a href="../view/orcamento-tablet.html">Tablet</a>
+            <a href="../view/orcamento-computador.html">Computador</a>
+        </nav>
+    </header>
+
+    <main class="form-page">
+        <section class="form-card">
+            <p class="eyebrow">Orçamento rápido</p>
+            <h1>Orçamento para celular</h1>
+            <p class="form-intro">Preencha os dados necessários para avaliarmos o reparo. O envio vai para o n8n configurado e você receberá a mensagem no WhatsApp.</p>
+
+            <form class="budget-form" data-device-type="Celular">
+                <input type="hidden" name="tipo" value="Celular">
+
+                <div class="form-grid">
+                    <label>
+                        Nome do cliente
+                        <input type="text" name="nome" placeholder="Ex.: Maria Silva" required>
+                    </label>
+                    <label>
+                        WhatsApp do cliente
+                        <input type="tel" name="whatsapp" placeholder="Ex.: (11) 99999-9999" required>
+                    </label>
+                    <label>
+                        Marca
+                        <input type="text" name="marca" placeholder="Ex.: Samsung, Apple, Motorola" required>
+                    </label>
+                    <label>
+                        Modelo
+                        <input type="text" name="modelo" placeholder="Ex.: iPhone 13, Galaxy A54" required>
+                    </label>
+                    <label>
+                        O aparelho liga?
+                        <select name="aparelho_liga" required>
+                            <option value="">Selecione</option>
+                            <option value="Sim">Sim</option>
+                            <option value="Não">Não</option>
+                            <option value="Às vezes">Às vezes</option>
+                        </select>
+                    </label>
+                    <label>
+                        Defeito principal
+                        <select name="defeito_principal" required>
+                            <option value="">Selecione</option>
+                            <option value="Tela quebrada/manchada">Tela quebrada/manchada</option>
+                            <option value="Bateria descarregando rápido">Bateria descarregando rápido</option>
+                            <option value="Conector de carga">Conector de carga</option>
+                            <option value="Molhou/oxidou">Molhou/oxidou</option>
+                            <option value="Sistema travando">Sistema travando</option>
+                            <option value="Outro">Outro</option>
+                        </select>
+                    </label>
+                </div>
+
+                <label>
+                    Descreva o problema
+                    <textarea name="descricao" rows="5" placeholder="Conte quando começou, o que aparece na tela e se já houve tentativa de reparo." required></textarea>
+                </label>
+
+                <button class="btn submit-btn" type="submit">Enviar orçamento pelo n8n</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 A-Tech Assistência Técnica. Todos os direitos reservados.</p>
+    </footer>
+    <script src="../js/config.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>
