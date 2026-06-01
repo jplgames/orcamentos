@@ -1,0 +1,90 @@
+diff --git index.html index.html
+index bdf55565bbcb6f29e6bc39f3224cd03710f5cfb2..8db79d3bd0193bf93283399ef6b844505656585f 100644
+--- index.html
++++ index.html
+@@ -1,61 +1,65 @@
+ <!DOCTYPE html>
+ <html lang="pt-BR">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+-    <title>A-Tech | Home</title>
+-    <link rel="stylesheet" href="styles.css">
++    <title>A-Tech | Orçamentos</title>
++    <link rel="stylesheet" href="css/style.css">
+ </head>
+ <body>
+     <header>
+-        <div class="logo"><h2>A-Tech</h2></div>
++        <a class="logo" href="index.html" aria-label="Voltar para a página inicial"><h2>A-Tech</h2></a>
++        <nav aria-label="Opções de orçamento">
++            <a href="orcamento-celular.html">Celular</a>
++            <a href="orcamento-tablet.html">Tablet</a>
++            <a href="orcamento-computador.html">Computador</a>
++        </nav>
+     </header>
+ 
+     <section class="hero">
+         <h1>Seu aparelho em boas mãos</h1>
+         <p>Solicite um orçamento rápido e gratuito para o seu dispositivo.</p>
+     </section>
+ 
+-    <div class="container">
++    <main class="container">
+         <h2 class="section-title">Escolha o seu dispositivo</h2>
+         <div class="categories-grid">
+-            <div class="category-card" onclick="location.href='orcamento.html?tipo=celular'">
++            <a class="category-card" href="orcamento-celular.html">
+                 <h3>📱 Celulares</h3>
+-                <p>Reparos de tela, bateria, software e mais para todas as marcas.</p>
++                <p>Informe marca, modelo, defeito e seu WhatsApp para receber o orçamento.</p>
+                 <span class="btn">Orçar Celular</span>
+-            </div>
++            </a>
+             
+-            <div class="category-card" onclick="location.href='orcamento.html?tipo=tablet'">
+-                <h3>平板 Tablets</h3>
+-                <p>Assistência completa para iPads e tablets Android.</p>
++            <a class="category-card" href="orcamento-tablet.html">
++                <h3>📲 Tablets</h3>
++                <p>Solicite assistência para iPads e tablets Android com os dados do aparelho.</p>
+                 <span class="btn">Orçar Tablet</span>
+-            </div>
++            </a>
+ 
+-            <div class="category-card" onclick="location.href='orcamento.html?tipo=computador'">
++            <a class="category-card" href="orcamento-computador.html">
+                 <h3>💻 Computadores</h3>
+-                <p>Manutenção em notebooks e desktops de alta performance.</p>
++                <p>Peça orçamento para notebooks e desktops informando o problema encontrado.</p>
+                 <span class="btn">Orçar Computador</span>
+-            </div>
++            </a>
+         </div>
+ 
+         <section class="ads-section">
+             <h2 class="section-title">Novidades & Serviços</h2>
+             <div class="news-grid">
+                 <div class="ad-item">
+                     <h4>🚀 Novo: Troca de Vidro</h4>
+                     <p>Agora realizamos a troca apenas do vidro frontal, mantendo seu display original e economizando até 40%.</p>
+                 </div>
+                 <div class="ad-item">
+                     <h4>🛠️ Limpeza Preventiva</h4>
+                     <p>Seu computador está lento ou esquentando? Faça uma limpeza interna e troca de pasta térmica conosco.</p>
+                 </div>
+             </div>
+         </section>
+-    </div>
++    </main>
+ 
+-    <footer style="text-align: center; padding: 20px; background: #343a40; color: white; margin-top: 50px;">
+-        <p>&copy; 2024 A-Tech Assistência Técnica. Todos os direitos reservados.</p>
++    <footer>
++        <p>&copy; 2026 A-Tech Assistência Técnica. Todos os direitos reservados.</p>
+     </footer>
+-    
+ </body>
+-</html>
+\ No newline at end of file
++</html>
