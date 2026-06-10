@@ -41,6 +41,7 @@
             );
         }
 
+        console.log('Tentando enviar para:', webhookUrl);
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), requestTimeout);
 
@@ -56,7 +57,7 @@
 
             if (!response.ok) {
                 throw new Error(
-                    `O n8n respondeu com status ${response.status}.`
+                    `O n8n respondeu com erro ${response.status}: ${response.statusText}`
                 );
             }
         } finally {
@@ -83,11 +84,15 @@
                 );
             })
             .catch((error) => {
-                const message =
-                    error.name === 'AbortError'
-                        ? 'Tempo de envio esgotado. Verifique o n8n e tente novamente.'
-                        : error.message;
+                let message = error.message;
 
+                if (error.name === 'AbortError') {
+                    message = 'Tempo de envio esgotado. Verifique o n8n e tente novamente.';
+                } else if (error instanceof TypeError && message === 'Failed to fetch') {
+                    message = 'Erro de conexão ou CORS. Verifique se o n8n está rodando e com CORS configurado.';
+                }
+
+                console.error('Erro detalhado ao enviar para o n8n:', error);
                 setStatus(form, message, 'error');
             })
             .finally(() => {
